@@ -1,0 +1,69 @@
+[[Russian Fonts]]
+
+7k and aa
+
+* Фаргус
+** https://www.old-games.ru/wiki/Seven_Kingdoms:_Ancient_Adversaries_(%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%8B)
+* GSC Game World
+
+/RESOURCES
+
+A_WAVE2.RES
+
+I_BUTTON.RES
+
+I_ENCYC.RES
+
+I_ICON.RES
+
+I_IF.RES
+
+I_MENU.RES
+
+TUT_PICT.RES
+
+/encyc
+
+* Phoenix Games Ltd. 
+
+/RESOURCES
+
+I_ICON.RES
+
+I_IF.RES
+
+I_MENU.RES
+
+I_MENU2.RES
+
+TUT_PICT.RES
+
+/ENCYC
+
+/GOD
+
+egyptian.ICN
+
+/SEAT
+
+egyptian.ICN
+
+indian.ICN
+
+zulu.ICN
+
+/UNIT
+
+f_ballis.ICN
+
+indian.ICN
+
+egyptian.ICN
+
+* ИДДК
+
+7kII
+
+http://siberian-studio.ru/loc_piratruz.php?game=SevenKingdoms2TheFryhtanWars
+
+http://siberian-studio.ru/loc_piratruz.php?game=SevenKingdomsAncientAdversaries
